@@ -64,6 +64,19 @@ Develop a workflow to derive glacier mass balance from a set of remote-sensing d
 
 8. Documentation/packaging - All
 
+## Workflow ##
+
+1. Original DEMs =>  || warptool.py || => warped DEMs
+
+2. warped DEMs + RGI mask + landcover => || demcoreg.py || => coregistered DEMs
+
+3. coregistered DEMs => || elevation_change.py || => dhdt
+
+4. dhdt => || gap_filling.py || => filled dhdt
+
+5. filled dhdt + RGI outlines => || mass_balance.py || => individual glacier MB
+
+
 ## Developers ##
 
 Amaury Dehecq ([adehecq](https://github.com/adehecq))
