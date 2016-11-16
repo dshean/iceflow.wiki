@@ -26,7 +26,7 @@ Amaury Dehecq ([adehecq](https://github.com/adehecq))
 
 David Shean (dshean)
 
-David Lilien ([GitHub](https://github.com/dlilien)
+David Lilien ([dlilien](https://github.com/dlilien))
 
 Salvatore G. Candela ([GitHub](https://github.com/scandelaOSU))
 
