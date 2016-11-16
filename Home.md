@@ -66,6 +66,8 @@ Develop a workflow to derive glacier mass balance from a set of remote-sensing d
 
 ## Workflow ##
 
+The workflow is composed of a set of 5 independent scripts, detailed below.
+ 
 1. Original DEMs =>  || warptool.py || => warped DEMs
 
 2. warped DEMs + RGI mask + landcover => || demcoreg.py || => coregistered DEMs
@@ -75,6 +77,16 @@ Develop a workflow to derive glacier mass balance from a set of remote-sensing d
 4. dhdt => || gap_filling.py || => filled dhdt
 
 5. filled dhdt + RGI outlines => || mass_balance.py || => individual glacier MB
+
+
+In order for the scripts to interact, we need to agree on some specifications:
+
+- format: the common format is GeoTIFF
+
+- no data value: store the GTiff with no data value = -9999
+
+- filename: the individuals DEMs will have a prefix to identify the DEM source (e.g. WV_, ASTER_...), the acquisition date written in the format YYYYMMDD, followed by a suffix depending on the processing step:
+ID_YYYYMMDD_warped.TIF , ID_YYYYMMDD_coreg.TIF...
 
 
 ## Developers ##
