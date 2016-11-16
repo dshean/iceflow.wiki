@@ -45,3 +45,6 @@ Ellie Bash ([ellie-b](https://github.com/ellie-b))
 Jessica Scheick ([JessicaS11](https://github.com/jessicas11))
 
 Iliyana Dobreva ([iliyanadobreva] (https://github.com/iliyanadobreva))
+
+## Notes ##
+![whiteboard 11/15/16](https://github.com/dshean/iceflow/blob/master/doc/img/IMG_4306.JPG)
