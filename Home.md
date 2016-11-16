@@ -12,13 +12,15 @@ Develop a workflow to derive glacier mass balance from a set of remote-sensing d
 
 3. DEM coregistration
 
-3. Elevation change difference/trends
+4. Elevation change difference/trends
 
-4. Interpolation and gap filling
+5. Interpolation and gap filling
 
 6. Density assumptions/model
 
 7. Compute mass change
+
+8. Documentation/packaging
 
 
 ## Developers ##
