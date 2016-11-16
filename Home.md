@@ -16,7 +16,7 @@ Develop a workflow to derive glacier mass balance from a set of remote-sensing d
 
 4. Elevation change difference/trends - Salvatore, Amaury
 
-5. Interpolation and gap filling - Iliyana, Jessica
+5. Interpolation and gap filling - Salvatore, Iliyana, Jessica
 
 6. Density assumptions/model
 
