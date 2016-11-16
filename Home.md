@@ -19,3 +19,8 @@ Develop a workflow to derive glacier mass balance from a set of remote-sensing d
 6. Density assumptions/model
 
 7. Compute mass change
+
+## Developers ##
+
+Amaury Dehecq (adehecq)
+
