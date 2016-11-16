@@ -30,6 +30,6 @@ David Lilien (dillies)
 
 Salvatore G. Candela ([GitHub](https://github.com/scandelaOSU))
 
-Ellie Bash (ellie-b)
+Ellie Bash ([ellie-b](https://github.com/ellie-b))
 
 Jessica Scheick ([JessicaS11](https://github.com/jessicas11))
