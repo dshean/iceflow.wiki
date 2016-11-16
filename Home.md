@@ -8,17 +8,18 @@ Develop a workflow to derive glacier mass balance from a set of remote-sensing d
 
 1. Develop a set of tools to download freely available data (SRTM, ASTER, landcover, ...)
 
-2. DEMs clipping, resampling and coregistration
+2. Raster clipping, resampling...
+
+3. DEM coregistration
 
 3. Elevation change difference/trends
 
 4. Interpolation and gap filling
 
-5. Clipping to area of interest
-
 6. Density assumptions/model
 
 7. Compute mass change
+
 
 ## Developers ##
 
