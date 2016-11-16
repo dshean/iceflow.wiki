@@ -24,6 +24,11 @@ Develop a workflow to derive glacier mass balance from a set of remote-sensing d
 
 8. Documentation/packaging - All
 
+## Links ##
+
+[Google Drive](https://drive.google.com/drive/folders/0B5c3UTO8DDZweC1McjdLY3Fna2M)
+
+[Original project page](https://github.com/geohackweek/geohackweek.github.io/tree/master/projects/glaciers)
 
 ## Developers ##
 
