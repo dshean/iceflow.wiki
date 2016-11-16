@@ -24,7 +24,7 @@ Salvatore, Amaury
 
 5. Interpolation and gap filling
 
-Iliyana, Jessica
+Salvatore, Iliyana, Jessica
 
 6. Density assumptions/model
 
