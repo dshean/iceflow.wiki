@@ -32,4 +32,4 @@ Salvatore G. Candela ([GitHub](https://github.com/scandelaOSU))
 
 Ellie Bash (ellie-b)
 
-Jessica Scheick ([GitHub](https://github.com/jessicas11))
+Jessica Scheick ([JessicaS11](https://github.com/jessicas11))
