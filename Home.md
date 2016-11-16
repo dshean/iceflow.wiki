@@ -14,7 +14,7 @@ Develop a workflow to derive glacier mass balance from a set of remote-sensing d
 
 4. Interpolation and gap filling
 
-5. Cliping to area of interest
+5. Clipping to area of interest
 
 6. Density assumptions/model
 
@@ -31,3 +31,5 @@ David Lilien (dillies)
 Salvatore G. Candela ([GitHub](https://github.com/scandelaOSU))
 
 Ellie Bash (ellie-b)
+
+Jessica Scheick ([GitHub](https://github.com/jessicas11))
