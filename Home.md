@@ -1,34 +1,68 @@
 # IceFlow wiki #
 
+## Quick Links ##
+
+[Google Drive](https://drive.google.com/drive/folders/0B5c3UTO8DDZweC1McjdLY3Fna2M)
+
+[Original project page](https://github.com/geohackweek/geohackweek.github.io/tree/master/projects/glaciers)
+
+## What do we call it? ##
+
+IceFlow, gmbflow, GMBflow
+
 ## Overall idea ##
 
 Develop a workflow to derive glacier mass balance from a set of remote-sensing derived DEMs.
 
 ## Steps ##
 
-0. Set up the repository - David & David
+0. Set up and organize repository - David & David
 
-1. Develop a set of tools to download freely available data (SRTM, ASTER, landcover, ...) - Iliyana, David S
+    - Research and add better notes for properly working with submodules
+
+1. Research and develop tools to download freely available data (SRTM, ASTER, landcover, ...) - Iliyana, David S
+
+    - Identify a good set of sample DEMs to use for development 
+    - Explore recent release of [elevation](https://github.com/bopen/elevation) for SRTM download
+    - Sample script to get latest RGI glacier polygons: [`demcoreg/get_glacier_poly.sh`](https://github.com/dshean/demcoreg/blob/master/demcoreg/get_glacier_poly.sh)
+    - Individual [ASTER14DEM 30 m products] (https://lpdaac.usgs.gov/dataset_discovery/aster/aster_products_table/ast14dem_v003) used for GDEM _should_ now be publicly available
 
 2. Raster clipping, resampling... - Ellie, Jessica, Amaury
 
-3. DEM coregistration - Ellie, Salvatore
+    - see [`pygeotools/warptool.py`](https://github.com/dshean/pygeotools/blob/master/pygeotools/warptool.py) and [`pygeotools/lib/warplib.py`](https://github.com/dshean/pygeotools/blob/master/pygeotools/lib/warplib.py)
+
+3. DEM co-registration - Ellie, Salvatore
+
+    - Need mask of exposed rock surfaces for each input DEM, see [`demcoreg/dem_mask.py`](https://github.com/dshean/demcoreg/blob/master/demcoreg/dem_mask.py)
+    - Run ASP's [`pc_align`](https://github.com/dshean/demcoreg/blob/master/demcoreg/pc_align_wrapper.sh) (see Section A.17 of [Official ASP documentation](https://byss.arc.nasa.gov/stereopipeline/binaries/asp_book-2.5.3.pdf)
+    - OR run one of the functions in [`demcoreg/coreglib.py`](https://github.com/dshean/demcoreg/blob/master/demcoreg/coreglib.py) to determine appropriate translation
+    - Compute elevation difference stats before and after co-registration
 
 4. Elevation change difference/trends - Salvatore, Amaury
 
-5. Interpolation and gap filling - Salvatore, Iliyana, Jessica
+    - For two input DEMs, see [`demcoreg/compute_dz.py`](https://github.com/dshean/demcoreg/blob/7e95a9b3c4e29ba77eb82b884127d4050c3194ec/demcoreg/compute_dz.py) and [`demcoreg/robust_stats.py`](https://github.com/dshean/demcoreg/blob/7e95a9b3c4e29ba77eb82b884127d4050c3194ec/demcoreg/robust_stats.py)
+    - For n input DEMs and generating a time series "stack", see [`pygeotools/make_stack.py`](https://github.com/dshean/pygeotools/blob/master/pygeotools/make_stack.py)
+        - Also consider xarray/dask after nDarray tutorials
 
-6. Density assumptions/model
+5. Interpolation, filtering, and gap filling - Salvatore, Iliyana, Jessica
+
+    - David S will dig up some existings Python scripts for filling nodata using several methods (GDAL, inpainting)
+    - See [`pygeotools/lib/filtlib.py`] - some filters 
+    - Do latest versions of OpenCV inpainting support Float32 inputs?
+
+    - [Continuous space-time?](http://physics.stackexchange.com/questions/33273/is-spacetime-discrete-or-continuous)
+        - Create DEMStack from arbitrary list of DEM inputs using [`make_stack.py`](https://github.com/dshean/pygeotools/blob/master/pygeotools/make_stack.py)
+        - Run [`ndinterp.py`](https://github.com/dshean/iceflow/blob/master/iceflow/ndinterp.py) with an input mask defining desired spatial extent for interpolation (or comment out for full stack extent)
+        - Currently stuck with hardcoded values for desired output timestamp, etc.
+
+6. Density assumptions/model (combine with 7?)
 
 7. Compute mass change - Amaury, David L.
 
+    - David S added [`vol_stats.py`](https://github.com/dshean/iceflow/blob/master/iceflow/vol_stats.py) for reference and quick analysis
+    - Assumes constant density for ice and prints stats of total volume change for unmasked pixels
+
 8. Documentation/packaging - All
-
-## Links ##
-
-[Google Drive](https://drive.google.com/drive/folders/0B5c3UTO8DDZweC1McjdLY3Fna2M)
-
-[Original project page](https://github.com/geohackweek/geohackweek.github.io/tree/master/projects/glaciers)
 
 ## Developers ##
 
