@@ -6,6 +6,8 @@ Develop a workflow to derive glacier mass balance from a set of remote-sensing d
 
 ## Steps ##
 
+0. Set up the repository - David & David
+
 1. Develop a set of tools to download freely available data (SRTM, ASTER, landcover, ...) - Iliyana, David S
 
 2. Raster clipping, resampling... - Ellie, Jessica, Amaury
