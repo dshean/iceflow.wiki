@@ -28,4 +28,4 @@ David Shean (dshean)
 
 David Lilien (dillies)
 
-Salvatore Candela ([GitHub](https://github.com/scandelaOSU)
+Salvatore Candela ([GitHub](https://github.com/scandelaOSU))
