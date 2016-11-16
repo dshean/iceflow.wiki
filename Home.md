@@ -1,0 +1,21 @@
+# IceFlow wiki #
+
+## Overall idea ##
+
+Develop a workflow to derive glacier mass balance from a set of remote-sensing derived DEMs.
+
+## Steps ##
+
+1. Develop a set of tools to download freely available data (SRTM, ASTER, landcover, ...)
+
+2. DEMs cliping, resampling and coregistration
+
+3. Elevation change difference/trends
+
+4. Interpolation and gap filling
+
+5. Cliping to area of interest
+
+6. Density assumptions/model
+
+7. Compute mass change
