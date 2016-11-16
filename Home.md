@@ -24,7 +24,7 @@ Develop a workflow to derive glacier mass balance from a set of remote-sensing d
 
 Amaury Dehecq ([adehecq](https://github.com/adehecq))
 
-David Shean (dshean)
+David Shean ([dshean](https://github.com/dshean)
 
 David Lilien ([dlilien](https://github.com/dlilien))
 
