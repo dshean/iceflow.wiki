@@ -26,4 +26,6 @@ Amaury Dehecq (adehecq)
 
 David Shean (dshean)
 
-David Lilien (dlilien)
+David Lilien (dillies)
+
+Salvatore Candela ([GitHub](https://github.com/scandelaOSU)
