@@ -29,3 +29,5 @@ David Shean (dshean)
 David Lilien (dillies)
 
 Salvatore G. Candela ([GitHub](https://github.com/scandelaOSU))
+
+Ellie Bash (ellie-b)
