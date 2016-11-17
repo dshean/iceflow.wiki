@@ -18,7 +18,7 @@ Develop a workflow to derive glacier mass balance from a set of remote-sensing d
 
 0. Set up and organize repository - David & David
 
-    - Research and add better notes for properly working with submodules
+    - ~~Research and add better notes for properly working with submodules~~
 
 1. Research and develop tools to download freely available data (SRTM, ASTER, landcover, ...) - Iliyana, David S
 
