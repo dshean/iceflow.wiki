@@ -92,6 +92,7 @@ The workflow is composed of a set of 5 independent scripts, detailed below.
 
 5. filled dhdt + RGI outlines => || mass_balance.py || => individual glacier MB
 
+We will work with the 32 m WV DEMs.
 
 In order for the scripts to interact, we need to agree on some specifications:
 
