@@ -103,6 +103,12 @@ In order for the scripts to interact, we need to agree on some specifications:
 - filename: the individuals DEMs will have a prefix to identify the DEM source (e.g. WV_, ASTER_...), the acquisition date written in the format YYYYMMDD, followed by a suffix depending on the processing step:
 ID_YYYYMMDD_warped.TIF , ID_YYYYMMDD_coreg.TIF...
 
+## Data ##
+
+We will start with the WV DEMs provided by David Shean. They cover 2 regions, we will start with the Ngozumpa glacier. The DEMs at 32 m resolution are all in the data/WV_Ngozumpa folder on the Google drive.
+
+Later, we can try to apply the processing chain to WV_Everest and to the ASTER DEMs.
+
 
 ## Developers ##
 
