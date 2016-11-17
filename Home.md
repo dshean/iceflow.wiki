@@ -69,13 +69,13 @@ Develop a workflow to derive glacier mass balance from a set of remote-sensing d
 
 Create a set of tools to read and display rasters and vectors, preferably using Python classes:
 
-- read/save rasters using GDAL - see georaster/georaster.py and the [`GeoHackWeek course`](https://geohackweek.github.io/raster/)
+- read/save rasters using GDAL - see georaster/georaster.py and the [GeoHackWeek course](https://geohackweek.github.io/raster/)
 
-- display the raster with coordinates, with different colorbar options (e.g. grey level for Byte type, RdBu for positive/negative values, viridis for only one sign...) - use matplotlib/basemap
+- display the raster with coordinates, with different colorbar options (e.g. grey level for Byte type, RdBu for positive/negative values, viridis for only one sign...) using matplotlib/basemap - see [visualization tools](https://github.com/geohackweek/visualization/blob/2f64c86d496a2d0f9e44239b43e76af33d60f4f9/docker/notebooks/Crescent_City_Inundation.ipynb)
 
-- read RGI outlines and display - see geoutils/geovector.py and [`GeoHackWeek course`](https://geohackweek.github.io/vector/04-geopandas-intro/) that uses GeoPanda
+- read RGI outlines and display - see geoutils/geovector.py and [GeoHackWeek course](https://geohackweek.github.io/vector/04-geopandas-intro/) that uses GeoPanda
 
-- create a quick raster/vector visualization tool that can be run from command-line using argparse - see pygeotools/pygeotools/warptool.py and [`argparse website`](https://docs.python.org/3/library/argparse.html)
+- create a quick raster/vector visualization tool that can be run from command-line using argparse - see pygeotools/pygeotools/warptool.py and [argparse website](https://docs.python.org/3/library/argparse.html)
 
 
 ## Workflow ##
