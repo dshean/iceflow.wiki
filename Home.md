@@ -22,10 +22,10 @@ Develop a workflow to derive glacier mass balance from a set of remote-sensing d
 
 1. Research and develop tools to download freely available data (SRTM, ASTER, landcover, ...) - Iliyana, David S
 
-    - Identify a good set of sample DEMs to use for development 
-    - Explore recent release of [elevation](https://github.com/bopen/elevation) for [SRTM] (http://www2.jpl.nasa.gov/srtm/) download
-    - Sample script to get latest RGI glacier polygons: [`demcoreg/get_glacier_poly.sh`](https://github.com/dshean/demcoreg/blob/master/demcoreg/get_glacier_poly.sh)
-    - Individual [ASTER14DEM 30 m products] (https://lpdaac.usgs.gov/dataset_discovery/aster/aster_products_table/ast14dem_v003) used for GDEM _should_ now be publicly available
+    - ~~Identify a good set of sample DEMs to use for development~~ 
+    - ~~Explore recent release of [elevation](https://github.com/bopen/elevation) for [SRTM] (http://www2.jpl.nasa.gov/srtm/) download~~
+    - ~~Sample script to get latest RGI glacier polygons: [`demcoreg/get_glacier_poly.sh`](https://github.com/dshean/demcoreg/blob/master/demcoreg/get_glacier_poly.sh)~~
+    - ~~Individual [ASTER14DEM 30 m products] (https://lpdaac.usgs.gov/dataset_discovery/aster/aster_products_table/ast14dem_v003) used for GDEM _should_ now be publicly available~~
 
 2. Raster clipping, resampling... - Ellie, Jessica, Amaury
 
@@ -42,7 +42,7 @@ Develop a workflow to derive glacier mass balance from a set of remote-sensing d
 
     - For two input DEMs, see [`demcoreg/compute_dz.py`](https://github.com/dshean/demcoreg/blob/7e95a9b3c4e29ba77eb82b884127d4050c3194ec/demcoreg/compute_dz.py) and [`demcoreg/robust_stats.py`](https://github.com/dshean/demcoreg/blob/7e95a9b3c4e29ba77eb82b884127d4050c3194ec/demcoreg/robust_stats.py)
     - For n input DEMs and generating a time series "stack", see [`pygeotools/make_stack.py`](https://github.com/dshean/pygeotools/blob/master/pygeotools/make_stack.py)
-        - Also consider xarray/dask after nDarray tutorials
+    - Also consider xarray/dask after nDarray tutorials
 
 5. Interpolation, filtering, and gap filling - Salvatore, Iliyana, Jessica
 
