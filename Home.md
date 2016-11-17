@@ -92,7 +92,7 @@ The workflow is composed of a set of 5 independent scripts, detailed below.
 
 5. filled dhdt + RGI outlines => || mass_balance.py || => individual glacier MB
 
-We will work with the 32 m WV DEMs.
+We will work with the 32 m WV DEMs. Two that have similar geographic coverage (and align with the ASTER DEMs) are: WV01_20141022 and WV01_20150607, both in the Khumbu_ASP directory.
 
 In order for the scripts to interact, we need to agree on some specifications:
 
