@@ -33,6 +33,7 @@ Develop a workflow to derive glacier mass balance from a set of remote-sensing d
 
 3. ~~DEM co-registration~~ **DONE** - Ellie, Salvatore
 
+## Steps to actually run ##
 1) run glacierhack_WV_coreg_all.sh in the folder with the un corrected DEMS
 
 2) run glacier hack_32_translate.sh in the folder with the corrected DEMS
