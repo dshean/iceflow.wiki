@@ -16,7 +16,7 @@ This is the same DEM after being filtered where the area not filtered is outside
 
 ![DEM_filtered](https://github.com/dshean/iceflow/blob/master/figs/dem_filtered.jpg)
 
-This figure shows the filtered DEMs over the Nepal study area for 2001. The red box delineates the study area and the portions of the DEMs which are not filtered are outside the area of the reference SRTM.
+This figure shows the filtered DEMs over the Nepal study area for 2001. The red box delineates the study area and the portions of the DEMs which are not filtered are outside the area of the reference SRTM. The red rectangle indicates the bounding box for which AST14DEM granules were searched for on NASA Reverb.
 
-![figure](https://github.com/dshean/iceflow/blob/master/figs/FilteredDEMs_Nepal2.jpg)
+![figure](https://github.com/dshean/iceflow/blob/master/figs/FilteredDEMs_Nepal.jpg)
 
