@@ -61,12 +61,12 @@ Develop a workflow to derive glacier mass balance from a set of remote-sensing d
         - Run [`ndinterp.py`](https://github.com/dshean/iceflow/blob/master/iceflow/ndinterp.py) with an input mask defining desired spatial extent for interpolation (or comment out for full stack extent)
         - Currently stuck with hardcoded values for desired output timestamp, etc.
 
-6. Density assumptions/model (combine with 7?)
-
-7. Compute mass change - Amaury, David L.
+5. [Density assumptions/model](https://github.com/dshean/iceflow/wiki/Step-5:-Mass-balance--(Amaury))
+    - Compute mass change - Amaury, David L.
 
     - David S added [`vol_stats.py`](https://github.com/dshean/iceflow/blob/master/iceflow/vol_stats.py) for reference and quick analysis
     - Assumes constant density for ice and prints stats of total volume change for unmasked pixels
+6. [Visualization](https://github.com/dshean/iceflow/wiki/Step-6:-Visualization-(Jessica,-Ellie))
 
 8. Documentation/packaging - All
 
