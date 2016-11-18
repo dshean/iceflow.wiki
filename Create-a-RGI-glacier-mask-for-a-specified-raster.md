@@ -1,6 +1,6 @@
 # Download the rgi_hma.* files on the Google drive
 
-import geovector as vect
+from geoutils import geovector as vect
 
 import georaster as raster
 
