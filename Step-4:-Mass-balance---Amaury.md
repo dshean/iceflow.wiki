@@ -55,3 +55,8 @@ Output :
 
 ![mass balance map](https://github.com/dshean/iceflow/blob/master/figs/mass_balance_map.png)
 
+## Things to improve ##
+
+- keep only polygons that are fully in the raster extent
+- add an option to read SLA in a shapefile
+- save the results in a text file or in the shapefile
