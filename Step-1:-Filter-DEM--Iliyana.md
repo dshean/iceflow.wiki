@@ -12,7 +12,7 @@ This is one AST14DEM before being filtered:
 
 ![DEM_raw](https://github.com/dshean/iceflow/blob/master/figs/dem_raw.jpg)
 
-This is the same DEM after being filtered:
+This is the same DEM after being filtered where the area not filtered is outside of the area of the reference DEM:
 
 ![DEM_filtered](https://github.com/dshean/iceflow/blob/master/figs/dem_filtered.jpg)
 
