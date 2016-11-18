@@ -23,6 +23,8 @@ To execute, put your worldview rasters into a folder called 'data' and call this
 
     ls data/*.tif | xargs make_stack.py -stack_fn=stack.tif --trend --stats --datestack
 
+![Output from make_stack.py](https://github.com/dshean/iceflow/blob/master/figs/make_stack_trend.png)
+
 ## Approach 2: ``iceflow.regression``
 
 Calculates a linear regression across all pixels in a stack are valid.  Pixel stacks with nodata values are excluded.
@@ -31,10 +33,6 @@ To execute, either:
 
     from iceflow import regression
     regression.make_regression('data', 'out_file.tif')
-
-![Output from make_stack.py](https://drive.google.com/file/d/0B9heUUajxWdjYkZvUW5HTTJaOTg/preview)
-
-<iframe src="https://drive.google.com/file/d/0B9heUUajxWdjUGZ0Y1dzTG5XTkU/preview" width="640" height="480"></iframe>
 
 Or else use the command-line interface:
 
@@ -58,4 +56,4 @@ Or else use the command-line interface:
                             Weights to use. Must match the number of worldview
                             DEMs.
 
-![Output from iceflow.regression](https://drive.google.com/file/d/0B9heUUajxWdjUGZ0Y1dzTG5XTkU/view?usp=sharing)
+![Output from iceflow.regression](https://github.com/dshean/iceflow/blob/master/figs/iceflow.regression.png)
