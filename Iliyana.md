@@ -10,4 +10,4 @@ The python file is called 'DEM_difference_filter.py' and it is in the 'iceflow' 
 
 These are all the DEMs over the Nepal study area for 2001:
 
-![](https://drive.google.com/open?id=0B82cNexbzrtJRnh4TEpWMGhXRlE)
+[Figure](https://drive.google.com/open?id=0B82cNexbzrtJRnh4TEpWMGhXRlE)
