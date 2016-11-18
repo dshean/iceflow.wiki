@@ -32,6 +32,7 @@ Develop a workflow to derive glacier mass balance from a set of remote-sensing d
     - see [`pygeotools/warptool.py`](https://github.com/dshean/pygeotools/blob/master/pygeotools/warptool.py) and [`pygeotools/lib/warplib.py`](https://github.com/dshean/pygeotools/blob/master/pygeotools/lib/warplib.py)
 
 3. ~~DEM co-registration~~ **DONE** - Ellie, Salvatore
+
 1) run glacierhack_WV_coreg_all.sh in the folder with the un corrected DEMS
 2) run glacier hack_32_translate.sh in the folder with the corrected DEMS
 
