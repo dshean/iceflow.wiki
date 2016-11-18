@@ -32,7 +32,9 @@ To execute, either:
     from iceflow import regression
     regression.make_regression('data', 'out_file.tif')
 
-![Output from make_stack.py](https://drive.google.com/file/d/0B9heUUajxWdjYkZvUW5HTTJaOTg/view?usp=sharing)
+![Output from make_stack.py](https://drive.google.com/file/d/0B9heUUajxWdjYkZvUW5HTTJaOTg/preview)
+
+<iframe src="https://drive.google.com/file/d/0B9heUUajxWdjUGZ0Y1dzTG5XTkU/preview" width="640" height="480"></iframe>
 
 Or else use the command-line interface:
 
