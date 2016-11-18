@@ -34,6 +34,7 @@ Develop a workflow to derive glacier mass balance from a set of remote-sensing d
 3. ~~DEM co-registration~~ **DONE** - Ellie, Salvatore
 
 1) run glacierhack_WV_coreg_all.sh in the folder with the un corrected DEMS
+
 2) run glacier hack_32_translate.sh in the folder with the corrected DEMS
 
     - ~~Need mask of exposed rock surfaces for each input DEM, see [`demcoreg/dem_mask.py`](https://github.com/dshean/demcoreg/blob/master/demcoreg/dem_mask.py)~~ skipping this to save time.
