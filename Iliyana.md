@@ -1,4 +1,6 @@
 1. AST14DEM
+2. f
+
 
 A document describing how to download AST14DEM (ASTER DEMs for indicvidual ASTER scenes) is available on the project's Google Drive. The document also describes sample ASTDEM14 data downloaded for Nepal and Bhutan, and also SRTMv3 data for the same two regions. 
 
