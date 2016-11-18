@@ -14,7 +14,7 @@ IceFlow, gmbflow, GMBflow
 
 Develop a workflow to derive glacier mass balance from a set of remote-sensing derived DEMs.
 
-## Steps ##
+## Steps for Development##
 
 0. Set up and organize repository - David & David
 
