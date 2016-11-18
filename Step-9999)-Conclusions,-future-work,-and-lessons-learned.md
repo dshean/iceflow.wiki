@@ -1,7 +1,8 @@
 ## Summary ##
 
-* Broke down the problem into modular stages
-* Workflow is functional for small sample (~4 DEMs) over test area
+* Modular workflow: arbitrary set of input DEMs to glacier mass balance estimates
+* Built tools for each step, wrapper script to run all
+* Validated using a small sample (~4 WorldView DEMs) over test area
 
 ## Future Work ##
 
