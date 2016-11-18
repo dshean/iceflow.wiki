@@ -10,7 +10,7 @@ The python file is called 'DEM_difference_filter.py' and it is in the 'iceflow' 
 
 This is one AST14DEM before being filtered:
 
-![DEM_raw](https://github.com/dshean/iceflow/blob/master/figs/dem_raw.jpg)
+![DEM_raw](https://github.com/dshean/iceflow/blob/master/figs/dem_raw2.jpg)
 
 This is the same DEM after being filtered where the area not filtered is outside of the area of the reference DEM:
 
