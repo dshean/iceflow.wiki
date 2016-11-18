@@ -20,7 +20,7 @@ Develop a workflow to derive glacier mass balance from a set of remote-sensing d
 
     - ~~Research and add better notes for properly working with submodules~~
 
-1. Research and develop tools to download freely available data (SRTM, ASTER, landcover, ...) - [Iliyana](https://github.com/dshean/iceflow/wiki/iliyana), David S
+1. [Research and develop tools to download freely available data (SRTM, ASTER, landcover, ...)](https://github.com/dshean/iceflow/wiki/Step-1:-Filter-DEM--Iliyana) Iliyana, David S
 
     - ~~Identify a good set of sample DEMs to use for development~~ 
     - ~~Explore recent release of [elevation](https://github.com/bopen/elevation) for [SRTM] (http://www2.jpl.nasa.gov/srtm/) download~~
