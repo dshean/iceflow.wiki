@@ -46,9 +46,10 @@ Develop a workflow to derive glacier mass balance from a set of remote-sensing d
 
 5. Interpolation, filtering, and gap filling - Salvatore, Iliyana, Jessica
 
-    - David S will dig up some existings Python scripts for filling nodata using several methods (GDAL, inpainting)
+    - ~~David S will dig up some existings Python scripts for filling nodata using several methods (GDAL, inpainting)~~
+    - See [`iceflow/dem_fill.py`]
     - See [`pygeotools/lib/filtlib.py`] - some filters 
-    - Do latest versions of OpenCV inpainting support Float32 inputs?
+    - ~~Do latest versions of OpenCV inpainting support Float32 inputs?~~
 
     - [Continuous space-time?](http://physics.stackexchange.com/questions/33273/is-spacetime-discrete-or-continuous)
         - Create DEMStack from arbitrary list of DEM inputs using [`make_stack.py`](https://github.com/dshean/pygeotools/blob/master/pygeotools/make_stack.py)
