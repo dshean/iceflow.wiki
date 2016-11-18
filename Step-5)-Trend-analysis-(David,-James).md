@@ -1,0 +1,39 @@
+# What it needs:
+
+* ``pygeoprocessing`` (``$ pip install pygeoprocessing``)
+    * Requires python 2.7.
+* ``numpy``
+* ``gdal``, with python SWIG bindings.
+* A folder containing WorldView GeoTiffs where:
+    * The rasters are in approximately the same place on earth
+    * All rasters have the extension ``.tif``.
+    * All filenames start with a date matching the pattern ``YYYYMMYY_``
+
+# What it does:
+
+A regression is calculated between all of the input layers provided.
+Currently, both approaches only do linear regressions.
+
+## Approach 1: ``make_stack.py``
+
+Part of pygeotools.  Takes an input stack of rasters and outputs a series of rasters with various interesting
+information.  The trend output from this is written to ``stack_trend.tif``.
+
+To execute, put your worldview rasters into a folder called 'data' and call this at the command-line:
+
+    ls data/*.tif | xargs make_stack.py -stack_fn=stack.tif --trend --stats --datestack
+
+## Approach 2: ``iceflow.regression``
+
+Calculates a linear regression across all pixels in a stack are valid.  Pixel stacks with nodata values are excluded.
+
+To execute, either:
+
+    from iceflow import regression
+    regression.make_regression('data', 'out_file.tif')
+
+Or else use the command-line interface:
+
+    python iceflow/regression.py --help
+
+
