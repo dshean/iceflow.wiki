@@ -1,5 +1,3 @@
-**Step 4: Compute mass balance**
-
 I wrote a Python script `mass_balance.py` that can be called from command-line or from Python. If typing in `mass_balance.py` in a terminal will display a help and input arguments.  
 
 ## What it does ##
@@ -20,7 +18,9 @@ Once you have the files downloaded from the Google Drive, run the command:
 Output :
 
 > Read input data
+
 > First plot
+
 > Loop on all features
 
 > #############################
