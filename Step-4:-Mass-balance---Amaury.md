@@ -17,40 +17,38 @@ Once you have the files downloaded from the Google Drive, run the command:
 
 Output :
 
-> Read input data
+> Read input data  
+> First plot  
+> Loop on all features  
 
-> First plot
-
-> Loop on all features
-
-> #############################
-> Glacier RGI id, mass balance (m w.e/yr)
-> RGI50-15.03417 -0.0690082728863
-> RGI50-15.03422 nan
-> RGI50-15.03473 -0.111523199081
-> RGI50-15.03474 0.00688942298293
-> RGI50-15.03734 -0.0544852077961
-> RGI50-15.09921 nan
-> RGI50-15.09923 nan
-> RGI50-15.09924 nan
-> RGI50-15.09925 nan
-> RGI50-15.09953 nan
-> RGI50-15.09962 nan
-> RGI50-15.09965 nan
-> RGI50-15.09991 0.462341594696
-> RGI50-15.10126 nan
-> RGI50-15.10130 nan
-> RGI50-15.10147 nan
-> RGI50-15.10154 nan
-> RGI50-15.10161 nan
-> RGI50-15.10180 nan
-> RGI50-15.10181 nan
-> RGI50-15.10188 nan
-> RGI50-15.10190 nan
-> RGI50-15.10193 nan
-> RGI50-15.10196 nan
-> RGI50-15.10205 nan
-> #############################
+> #############################  
+> Glacier RGI id, mass balance (m w.e/yr)  
+> RGI50-15.03417 -0.0690082728863  
+> RGI50-15.03422 nan  
+> RGI50-15.03473 -0.111523199081  
+> RGI50-15.03474 0.00688942298293  
+> RGI50-15.03734 -0.0544852077961  
+> RGI50-15.09921 nan  
+> RGI50-15.09923 nan  
+> RGI50-15.09924 nan  
+> RGI50-15.09925 nan  
+> RGI50-15.09953 nan  
+> RGI50-15.09962 nan  
+> RGI50-15.09965 nan  
+> RGI50-15.09991 0.462341594696  
+> RGI50-15.10126 nan  
+> RGI50-15.10130 nan  
+> RGI50-15.10147 nan  
+> RGI50-15.10154 nan  
+> RGI50-15.10161 nan  
+> RGI50-15.10180 nan  
+> RGI50-15.10181 nan  
+> RGI50-15.10188 nan  
+> RGI50-15.10190 nan  
+> RGI50-15.10193 nan  
+> RGI50-15.10196 nan  
+> RGI50-15.10205 nan  
+> #############################  
 
 
 ![dhdt map](https://github.com/dshean/iceflow/blob/master/figs/dhdt_map_outlines.png)
