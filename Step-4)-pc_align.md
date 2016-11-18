@@ -16,4 +16,5 @@
 
 # What it Does
 
+glacier hack_WV_coreg_all.sh is a wrapper around glacier hack_pcalign.sh, which is a function that deals with parameter and file passing to the pcalign tool in ASP. the wrapper contains file names of files to be operated on.
 
