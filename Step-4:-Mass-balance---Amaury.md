@@ -19,9 +19,9 @@ Once you have the files downloaded from the Google Drive, run the command:
 
 Output :
 
-Read input data
-First plot
-Loop on all features
+> Read input data
+> First plot
+> Loop on all features
 
 > #############################
 > Glacier RGI id, mass balance (m w.e/yr)
