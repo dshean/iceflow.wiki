@@ -27,6 +27,8 @@ To get the final, translated DEM, you need to run _glacierhack_32_translate.sh_,
 
 - Automate the filename identification and wrapper scripts to work with arbitrary amounts of files
 
+- Automatically collate stats and error values from this process into a single log file for the whole process.
 
+- eliminate intermediate products and optimize.
 
 
