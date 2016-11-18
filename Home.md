@@ -27,7 +27,7 @@ Develop a workflow to derive glacier mass balance from a set of remote-sensing d
     - ~~Sample script to get latest RGI glacier polygons: [`demcoreg/get_glacier_poly.sh`](https://github.com/dshean/demcoreg/blob/master/demcoreg/get_glacier_poly.sh)~~
     - ~~Individual [ASTER14DEM 30 m products] (https://lpdaac.usgs.gov/dataset_discovery/aster/aster_products_table/ast14dem_v003) used for GDEM _should_ now be publicly available~~
 
-2. Raster clipping, resampling... - Ellie, Jessica, Amaury
+2. [Raster clipping, resampling...](https://github.com/dshean/iceflow/wiki/Step-2:-pc_align-Sal) - Ellie, Jessica, Amaury
 
     - see [`pygeotools/warptool.py`](https://github.com/dshean/pygeotools/blob/master/pygeotools/warptool.py) and [`pygeotools/lib/warplib.py`](https://github.com/dshean/pygeotools/blob/master/pygeotools/lib/warplib.py)
 
