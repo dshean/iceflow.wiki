@@ -21,6 +21,16 @@ _glacierhack_WV_coreg_all.sh_ is a wrapper around _glacierhack_pcalign.sh_, whic
 To get the final, translated DEM, you need to run _glacierhack_32_translate.sh_, which is a wrapper for apply_dem_translation.py in the [demcoreg](https://github.com/dshean/demcoreg) toolbox written by [dshean](https://github.com/dshean).
 
 
+# Sample data results
+
+## Trend before co-registration:
+
+![Trend before coreg](https://github.com/dshean/iceflow/blob/master/figs/WV_Ngozumpa/20100609_0450_1050410001B4E300_1050410001B4DC00-DEM_32m_20151018_0514_1050010001B64900_1050010001B64A00-DEM_32m_stack_4_trend_trim_fig.png) 
+
+## Trend after co-registration:
+
+![Trend after coreg](https://github.com/dshean/iceflow/blob/master/figs/WV_Ngozumpa_trans/20100609_0450_1050410001B4E300_1050410001B4DC00-DEM_32m_trans_20151018_0514_1050010001B64900_1050010001B64A00-DEM_32m_stack_4_trend_trim_fig.png)
+
 # Things to Improve
 
 - Add DEM masking function to automatically filter out non-stable terrain from reference DEM
