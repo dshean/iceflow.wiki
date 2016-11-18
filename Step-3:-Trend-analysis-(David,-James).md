@@ -36,4 +36,22 @@ Or else use the command-line interface:
 
     python iceflow/regression.py --help
 
+    usage: regression.py [-h] [--degree [DEGREE]]
+                         [--weights [WEIGHT [WEIGHT ...]]]
+                         dem_dir out_filename
+
+    Calculate regression from WorldView DEMs.
+
+    positional arguments:
+      dem_dir               Directory of worldview DEMs.
+      out_filename          Where to save the output file.
+
+    optional arguments:
+      -h, --help            show this help message and exit
+      --degree [DEGREE], -d [DEGREE]
+                            Degree of the polynomial function to fit.
+      --weights [WEIGHT [WEIGHT ...]], -w [WEIGHT [WEIGHT ...]]
+                            Weights to use. Must match the number of worldview
+                            DEMs.
+
 
