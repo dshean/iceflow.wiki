@@ -46,6 +46,7 @@ Develop a workflow to derive glacier mass balance from a set of remote-sensing d
 
     - For two input DEMs, see [`demcoreg/compute_dz.py`](https://github.com/dshean/demcoreg/blob/7e95a9b3c4e29ba77eb82b884127d4050c3194ec/demcoreg/compute_dz.py) and [`demcoreg/robust_stats.py`](https://github.com/dshean/demcoreg/blob/7e95a9b3c4e29ba77eb82b884127d4050c3194ec/demcoreg/robust_stats.py)
     - For n input DEMs and generating a time series "stack", see [`pygeotools/make_stack.py`](https://github.com/dshean/pygeotools/blob/master/pygeotools/make_stack.py)
+        - Alternatively, take a look at [`iceflow/regression.py`](https://github.com/dshean/pygeotools/blob/master/iceflow/regression.py) for a numpy/pygeoprocessing-based implementation.
     - Also consider xarray/dask after nDarray tutorials
 
 5. Interpolation, filtering, and gap filling - Salvatore, Iliyana, Jessica
