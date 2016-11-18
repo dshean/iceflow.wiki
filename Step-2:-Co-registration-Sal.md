@@ -24,7 +24,8 @@ To get the final, translated DEM, you need to run _glacierhack_32_translate.sh_,
 # Sample data results
 
 Four WorldView DEM inputs (initial accuracy <5-10 m horizontal/vertical)
-(replace with elevation std)
+
+(replace these figs with elevation std, display side by side)
 
 ## Trend before co-registration:
 
