@@ -37,10 +37,9 @@ Develop a workflow to derive glacier mass balance from a set of remote-sensing d
     - ~~OR run one of the functions in [`demcoreg/coreglib.py`](https://github.com/dshean/demcoreg/blob/master/demcoreg/coreglib.py) to determine appropriate translation~~
     - Compute elevation difference stats before and after co-registration
 
-## Steps to actually run ##
-1) run glacierhack_WV_coreg_all.sh in the folder with the un corrected DEMS
+    - (1) run glacierhack_WV_coreg_all.sh in the folder with the un corrected DEMS
 
-2) run glacier hack_32_translate.sh in the folder with the corrected DEMS
+    - (2) run glacier hack_32_translate.sh in the folder with the corrected DEMS
 
 
 4. Elevation change difference/trends - Salvatore, Amaury
