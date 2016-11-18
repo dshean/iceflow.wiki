@@ -49,7 +49,7 @@ Develop a workflow to derive glacier mass balance from a set of remote-sensing d
         - Alternatively, take a look at [`iceflow/regression.py`](https://github.com/dshean/iceflow/blob/master/iceflow/regression.py) for a numpy/pygeoprocessing-based implementation.
     - Also consider xarray/dask after nDarray tutorials
 
-5. Interpolation, filtering, and gap filling - Salvatore, Iliyana, Jessica
+4. [Interpolation, filtering, and gap filling](https://github.com/dshean/iceflow/wiki/Step-4:-Fill-gaps) - Salvatore, Iliyana, Jessica
 
     - ~~David S will dig up some existings Python scripts for filling nodata using several methods (GDAL, inpainting)~~
     - See [`iceflow/dem_fill.py`]
