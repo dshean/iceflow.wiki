@@ -27,11 +27,11 @@ Four WorldView DEM inputs (initial accuracy <5-10 m horizontal/vertical)
 
 (replace these figs with elevation std, display side by side)
 
-## Trend before co-registration:
+## Before co-registration:
 
 ![Trend before coreg](https://github.com/dshean/iceflow/blob/master/figs/WV_Ngozumpa/20100609_0450_1050410001B4E300_1050410001B4DC00-DEM_32m_20151018_0514_1050010001B64900_1050010001B64A00-DEM_32m_stack_4_trend_trim_fig.png) 
 
-## Trend after co-registration:
+## After co-registration:
 
 ![Trend after coreg](https://github.com/dshean/iceflow/blob/master/figs/WV_Ngozumpa_trans/20100609_0450_1050410001B4E300_1050410001B4DC00-DEM_32m_trans_20151018_0514_1050010001B64900_1050010001B64A00-DEM_32m_stack_4_trend_trim_fig.png)
 
