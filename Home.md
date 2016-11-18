@@ -33,7 +33,7 @@ Develop a workflow to derive glacier mass balance from a set of remote-sensing d
 
 3. DEM co-registration - Ellie, Salvatore
 
-    - Need mask of exposed rock surfaces for each input DEM, see [`demcoreg/dem_mask.py`](https://github.com/dshean/demcoreg/blob/master/demcoreg/dem_mask.py)
+    - ~~Need mask of exposed rock surfaces for each input DEM, see [`demcoreg/dem_mask.py`](https://github.com/dshean/demcoreg/blob/master/demcoreg/dem_mask.py)~~ skipping this to save time.
     - ~~Run ASP's [`pc_align`](https://github.com/dshean/demcoreg/blob/master/demcoreg/pc_align_wrapper.sh) (see Section A.17 of [Official ASP documentation](https://byss.arc.nasa.gov/stereopipeline/binaries/asp_book-2.5.3.pdf)~~
     - ~~OR run one of the functions in [`demcoreg/coreglib.py`](https://github.com/dshean/demcoreg/blob/master/demcoreg/coreglib.py) to determine appropriate translation~~
     - Compute elevation difference stats before and after co-registration
