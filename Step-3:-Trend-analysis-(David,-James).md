@@ -32,6 +32,8 @@ To execute, either:
     from iceflow import regression
     regression.make_regression('data', 'out_file.tif')
 
+![Output from make_stack.py](https://drive.google.com/file/d/0B9heUUajxWdjYkZvUW5HTTJaOTg/view?usp=sharing)
+
 Or else use the command-line interface:
 
     python iceflow/regression.py --help
@@ -54,4 +56,4 @@ Or else use the command-line interface:
                             Weights to use. Must match the number of worldview
                             DEMs.
 
-
+![Output from iceflow.regression](https://drive.google.com/file/d/0B9heUUajxWdjUGZ0Y1dzTG5XTkU/view?usp=sharing)
