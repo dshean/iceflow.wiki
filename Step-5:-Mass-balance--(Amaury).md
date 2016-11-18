@@ -55,6 +55,8 @@ Output :
 
 ![mass balance map](https://github.com/dshean/iceflow/blob/master/figs/mass_balance_map.png)
 
+![mass balance map](https://github.com/dshean/iceflow/blob/master/figs/mass_balance_map_Gardelle.png)
+
 ## Things to improve ##
 
 - keep only polygons that are fully in the raster extent
