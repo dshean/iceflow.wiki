@@ -16,5 +16,6 @@
 
 # What it Does
 
-_glacierhack_WV_coreg_all.sh_ is a wrapper around _glacierhack_pcalign.sh_, which is a function that deals with parameter and file passing to the pcalign tool in ASP. the wrapper contains file names of files to be operated on.
+_glacierhack_WV_coreg_all.sh_ is a wrapper around _glacierhack_pcalign.sh_, which is a function that deals with parameter and file passing to the pcalign tool in ASP. the wrapper contains file names of files to be operated on. Note that this step** does not** apply the translation, it only computes it.
 
+To get the final, translated DEM, you need to run _glacierhack_32_translate.sh_, which is a wrapper for apply_dem_translation.py in the [demcoreg](https://github.com/dshean/demcoreg) toolbox written by [dshean](https://github.com/dshean).
