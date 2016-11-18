@@ -10,4 +10,5 @@ The python file is called 'DEM_difference_filter.py' and it is in the 'iceflow' 
 
 This [figure](https://drive.google.com/open?id=0B82cNexbzrtJRnh4TEpWMGhXRlE) shows the filtered DEMs over the Nepal study area for 2001. The red box delineates the study area and the portions of the DEMs which are not filtered are outside the area of the reference SRTM.
 
+![figure](https://github.com/dshean/iceflow/blob/master/figs/FilteredDEMs_Nepal2.jpg)
 
