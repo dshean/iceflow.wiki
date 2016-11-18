@@ -21,7 +21,7 @@ _glacierhack_WV_coreg_all.sh_ is a wrapper around _glacierhack_pcalign.sh_, whic
 To get the final, translated DEM, you need to run _glacierhack_32_translate.sh_, which is a wrapper for apply_dem_translation.py in the [demcoreg](https://github.com/dshean/demcoreg) toolbox written by [dshean](https://github.com/dshean).
 
 
-# Sample data results
+# Sample data results (replace with elevation std)
 
 ## Trend before co-registration:
 
