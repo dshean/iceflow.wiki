@@ -31,7 +31,7 @@ Develop a workflow to derive glacier mass balance from a set of remote-sensing d
 
         - see [`pygeotools/warptool.py`](https://github.com/dshean/pygeotools/blob/master/pygeotools/warptool.py) and [`pygeotools/lib/warplib.py`](https://github.com/dshean/pygeotools/blob/master/pygeotools/lib/warplib.py)
 
-3. [DEM co-registration](https://github.com/dshean/iceflow/wiki/Step-2:-pc_align-Sal) - Ellie, Salvatore
+2. [DEM co-registration](https://github.com/dshean/iceflow/wiki/Step-2:-pc_align-Sal) - Ellie, Salvatore
     - ~~Need mask of exposed rock surfaces for each input DEM, see [`demcoreg/dem_mask.py`](https://github.com/dshean/demcoreg/blob/master/demcoreg/dem_mask.py)~~ skipping this to save time.
     - ~~Run ASP's [`pc_align`](https://github.com/dshean/demcoreg/blob/master/demcoreg/pc_align_wrapper.sh) (see Section A.17 of [Official ASP documentation](https://byss.arc.nasa.gov/stereopipeline/binaries/asp_book-2.5.3.pdf)~~
     - ~~OR run one of the functions in [`demcoreg/coreglib.py`](https://github.com/dshean/demcoreg/blob/master/demcoreg/coreglib.py) to determine appropriate translation~~
@@ -42,7 +42,7 @@ Develop a workflow to derive glacier mass balance from a set of remote-sensing d
     - (2) run glacier hack_32_translate.sh in the folder with the corrected DEMS
 
 
-4. Elevation change difference/trends - Salvatore, Amaury
+3. [Elevation change difference/trends](https://github.com/dshean/iceflow/wiki/Step-3:-Trend-analysis-(David,-James)) - Salvatore, Amaury
 
     - For two input DEMs, see [`demcoreg/compute_dz.py`](https://github.com/dshean/demcoreg/blob/7e95a9b3c4e29ba77eb82b884127d4050c3194ec/demcoreg/compute_dz.py) and [`demcoreg/robust_stats.py`](https://github.com/dshean/demcoreg/blob/7e95a9b3c4e29ba77eb82b884127d4050c3194ec/demcoreg/robust_stats.py)
     - For n input DEMs and generating a time series "stack", see [`pygeotools/make_stack.py`](https://github.com/dshean/pygeotools/blob/master/pygeotools/make_stack.py)
