@@ -7,6 +7,7 @@
 - David Lilien 
 - Ellie Bash
 - Iliyana Dobreva
+- James Douglass
 - Jessica Scheick
 - Salvatore G. Candela 
 
