@@ -4,7 +4,9 @@
 
 [Google Drive]
 
-[Original project page](https://github.com/geohackweek/geohackweek.github.io/tree/master/projects/iceflow)
+[Original project page](https://github.com/geohackweek/geohackweek.github.io/tree/master/projects/glaciermassbal)
+
+[Original subproject page](https://github.com/geohackweek/geohackweek.github.io/tree/master/projects/iceflow)
 
 ## What do we call it? ##
 
