@@ -2,7 +2,7 @@
 
 ## Quick Links ##
 
-[Google Drive](https://drive.google.com/drive/folders/0B5c3UTO8DDZweC1McjdLY3Fna2M)
+[Google Drive]
 
 [Original project page](https://github.com/geohackweek/geohackweek.github.io/tree/master/projects/glaciers)
 
